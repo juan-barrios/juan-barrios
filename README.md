@@ -24,20 +24,48 @@ Me gusta construir tecnología completa: desde el circuito y el firmware que lee
 
 ## Proyectos destacados
 
+### [Lobo, el juego](https://github.com/juan-barrios/Lobo-The-Game)
+
+Juego multijugador en tiempo real del clásico «Hombres Lobo»: cada jugador usa su propio teléfono y la partida se sincroniza al instante entre todos. Tiene salas con invitación por QR, fases de noche y día, votaciones y reglas de seguridad que separan la información pública de la secreta.
+
+<p align="center">
+  <img src="assets/lobo-partida.png" alt="Cuatro pantallas de una partida en celular: revelación del rol de Hombre Lobo, acción nocturna de los lobos, votación de día y pantalla final" width="820">
+</p>
+
+*React, TypeScript, Firebase (Auth + Realtime Database), Vitest, GitHub Actions.*
+
+### [Microprocesadores (PIC16F887)](https://github.com/juan-barrios/Microprocesadores)
+
+15 prácticas y 2 proyectos de sistemas embebidos en C, desde encender un LED hasta un simulador de elevador de 6 pisos controlado por una máquina de estados con interrupciones de temporizador. Cada trabajo se simuló en Proteus y se armó en protoboard.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/c51abb94-2463-4321-a420-dad0d53d1283" alt="Simulador de elevador funcionando: el LCD muestra piso actual, piso objetivo y estado mientras los LEDs indican el piso" height="260"><br>
+      <sub><b>Simulador de elevador:</b> teclado 4×4, LCD 16×2 y máquina de estados</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/69f6201c-55f5-4e3b-8850-a72897ec1db1" alt="Personaje en un LCD 16x2 que se mueve con un joystick, cruza los bordes y salta al presionar un botón" height="260"><br>
+      <sub><b>Videojuego con joystick:</b> ADC de dos canales en un LCD 16×2</sub>
+    </td>
+  </tr>
+</table>
+
+*C (XC8), MPLAB X, Proteus, GitHub Actions.*
+
+### Más proyectos
+
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
 | [**Caracterizador de β**](https://github.com/juan-barrios/Proyecto-Final-Laboratorio-de-Electr-nica) | Sistema embebido que mide automáticamente la ganancia β de un transistor de potencia y grafica β contra I<sub>C</sub>. Incluye un Arduino simulado para probar todo sin hardware. | Arduino UNO, C++, Python, pytest |
-| [**Microprocesadores**](https://github.com/juan-barrios/Microprocesadores) | 15 prácticas y 2 proyectos en C sobre el PIC16F887, entre ellos un simulador de elevador de 6 pisos con máquina de estados e interrupciones de temporizador. | C (XC8), MPLAB X, Proteus, GitHub Actions |
 
-### Próximamente públicos
+#### Próximamente públicos
 
 <!-- TODO (Juan): cuando hagas público cada repositorio, cambia su nombre por el enlace y súbelo a la tabla de arriba:
      https://github.com/juan-barrios/Monitor-postura
-     https://github.com/juan-barrios/Lobo-The-Game
      https://github.com/juan-barrios/Storage-Manager -->
 
 - **Monitor de postura:** una ESP32-CAM transmite video a una app en Python que sigue tres marcadores de color (oreja, hombro y cadera), calcula el ángulo del hombro y avisa cuando la postura se sale del rango. Proyecto de Instrumentación Médica. *ESP32-CAM, Python, OpenCV, pytest.*
-- **Lobo, el juego:** versión web multijugador en tiempo real del juego del Lobo, con salas, roles y reglas de seguridad probadas. *React, TypeScript, Firebase, Vitest, GitHub Actions.*
 - **Storage Manager:** inventario del hogar con escáner de códigos de barras, categorías, alertas de existencias y estadísticas de consumo. *React, TypeScript, Supabase.*
 
 ---
