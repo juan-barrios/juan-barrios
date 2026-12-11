@@ -16,6 +16,12 @@ Me gusta construir tecnología completa: desde el circuito y el firmware que lee
 
 ---
 
+## Investigación
+
+- **"Single-Model Symptom Extraction from Electronic Health Records"**: artículo aceptado y próximo a publicarse por la Sociedad Mexicana de Ingeniería Biomédica (SOMIB).
+
+---
+
 ## Proyectos destacados
 
 | Proyecto | Qué hace | Tecnologías |
@@ -54,12 +60,10 @@ Me gusta construir tecnología completa: desde el circuito y el firmware que lee
 
 ---
 
-<!-- TODO (Juan): sección opcional de investigación, por ejemplo un artículo o póster presentado. Dime el título y dónde se presentó y la agrego. -->
-
 ## Contacto
 
-<!-- TODO (Juan): agrega tu LinkedIn y el correo que quieras mostrar a reclutadores. Ejemplo:
-- LinkedIn: https://www.linkedin.com/in/tu-usuario
-- Correo: tu-correo@ejemplo.com -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Gerardo%20Barrios%20Garc%C3%ADa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-gerardo-barrios-garc%C3%ADa/)
+
+<!-- TODO (Juan): si quieres, agrega el correo que quieras mostrar a reclutadores. -->
 
 Estoy abierto a prácticas profesionales y proyectos donde la ingeniería biomédica y el software se encuentren.
